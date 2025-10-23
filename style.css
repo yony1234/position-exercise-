@@ -1,0 +1,103 @@
+body {
+  background: #002754;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 700;
+  color: white;
+  text-align: center;
+  font-size: 25px;
+}
+
+h1 {
+  position: sticky;
+  top: 0%;
+  z-index: 10;
+  text-transform: uppercase;
+  background: #002754;
+  display: inline-block;
+}
+
+h2 {position: sticky;
+  top: 60px;
+  z-index: 9;
+  text-decoration: underline;
+  background: #7B6FDE;
+  width: 20%;
+  margin: auto;
+}
+
+div {
+  padding: 20px;
+  width: 65px;
+  height: 65px;
+  border-radius: 50px;
+  display: inline-block;
+}
+
+section {
+  width: 50vw;
+  height: 20vw;
+  margin: auto;
+}
+
+#one {
+  background: rgb(200,60,60);
+}
+
+#two {
+  font-weight: 400;
+  border-top: 2px solid white;
+  border-bottom: 2px solid white;
+  background-color: #266ef6;
+}
+
+#space {
+  position: relative;
+  background: #266ef6;
+  left: -115px;
+  top: 115px;
+}
+
+#power {
+  position: relative;
+  background: #e429f2;
+  left: -225px;
+}
+
+#soul {
+  position: absolute;
+  background: #ff8b00;
+bottom: 0;
+right: 0;
+}
+
+#reality {
+  position: relative;
+  background: #ff0130;
+  bottom:150px ;
+  right: 0;
+}
+
+#mind {
+  background: #ffd300;
+  position: fixed;
+  right: 0;
+}
+
+#time {
+  background: #12e772;
+  position: fixed;
+  top: 0;
+  right: 0;
+}
+
+#scroll {
+  margin-bottom: 2000px;
+}
+
+h1 {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+/* START BELOW THIS LINE */
